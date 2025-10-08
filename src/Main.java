@@ -16,13 +16,13 @@ public class Main {
     System.out.println("Значение переменной f с типом  float = " + f);
     System.out.println("Значение переменной e c типом double = " + e);
 
-    float F = 27.12f;
-    long L = 987678965549L;
-    float F2 = 2.786f; // В задании дана запятая, но должна быть точка.
-    short S = 569;
-    short S2 = -159;
-    int i = 27897; // Можно было использовать Short,  но Short был в прошлой строке
-    byte B = 67;
+    float flo = 27.12f;
+    long lon = 987678965549L;
+    float floTwo = 2.786f; // В задании дана запятая, но должна быть точка.
+    short shorty = 569;
+    short shortyTwo = -159;
+    int in = 27897; // Можно было использовать Short,  но Short был в прошлой строке
+    byte byti = 67;
 
     byte ludmilaPavlovna = 23;
     byte annaSerheevna = 27;
